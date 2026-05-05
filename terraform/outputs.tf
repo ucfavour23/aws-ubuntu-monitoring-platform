@@ -1,0 +1,17 @@
+# DNS name users can open to reach the Application Load Balancer.
+output "alb_dns_name" {
+  description = "Public DNS name of the Application Load Balancer."
+  value       = aws_lb.app.dns_name
+}
+
+# Full HTTP URL for the deployed monitoring application.
+output "application_url" {
+  description = "HTTP URL for the Ubuntu Monitoring Platform."
+  value       = "http://${aws_lb.app.dns_name}"
+}
+
+# Target group ARN used by the Auto Scaling Group.
+output "target_group_arn" {
+  description = "ARN of the ALB target group."
+  value       = aws_lb_target_group.app.arn
+}

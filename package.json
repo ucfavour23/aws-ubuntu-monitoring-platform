@@ -1,0 +1,17 @@
+{
+  "name": "ubuntu-monitoring-platform",
+  "version": "1.0.0",
+  "description": "Node.js monitoring app for an AWS Ubuntu Auto Scaling platform.",
+  "main": "app/server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node app/server.js",
+    "check": "node --check app/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

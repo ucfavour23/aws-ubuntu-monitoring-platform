@@ -1,0 +1,28 @@
+# Terraform local state and provider artifacts
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform variable files can contain environment-specific values
+*.tfvars
+*.tfvars.json
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+
+# Generated archives and screenshots
+*.zip
+*.tar.gz
