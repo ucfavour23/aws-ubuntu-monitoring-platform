@@ -2,13 +2,13 @@
 
 Terraform portfolio project for deploying a scalable, highly available AWS infrastructure for an internal monitoring application running on Ubuntu EC2 instances.
 
-## Recruiter-Friendly Summary
+## Summary
 
 NovaRetail, a fast-growing retail startup, needed a more reliable way to host its internal monitoring application as traffic increased across the engineering and operations teams. I designed and deployed an AWS infrastructure solution using Terraform that distributes traffic through an Application Load Balancer, maintains healthy Ubuntu EC2 capacity with an Auto Scaling Group, and uses CloudWatch alarms to detect sustained CPU pressure.
 
 This project demonstrates practical cloud engineering skills across infrastructure as code, AWS networking, load balancing, auto scaling, health checks, monitoring, and operational troubleshooting.
 
-## Real-World Scenario
+##Scenario
 
 NovaRetail's internal monitoring application was originally running with limited capacity and no automated recovery path. As the company grew, more internal users depended on the service to check system health and operational status. The business needed infrastructure that could:
 
